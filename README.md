@@ -26,3 +26,7 @@ Couples can preview their invitation as they add photos, music, and venue detail
 
 - [Kanban board](https://github.com/Abhinav-bM/KANBAN-APP-REACT-FRONTEND) · [Backend](https://github.com/Abhinav-bM/KANBAN-APP-REACT-BACKEND)
 - [Blog API](https://github.com/Abhinav-bM/BLOG-APP-API) · Node.js, MongoDB, and JWT authentication
+
+## Connect with me
+
+[Portfolio](https://abhinavbmanoj.online/) · [LinkedIn](https://www.linkedin.com/in/abhinav-b-manoj-492875265/) · [Email](mailto:abhinavbmanoj@gmail.com)
